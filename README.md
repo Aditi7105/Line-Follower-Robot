@@ -80,16 +80,6 @@ Line-Follower-Robot/
 
 ---
 
-# 📸 Circuit Diagram
-
-Add your generated circuit diagram image here:
-
-```markdown
-![Circuit Diagram](circuit_diagram.png)
-```
-
----
-
 # 🎯 Features
 
 - Simple line tracking
@@ -111,4 +101,4 @@ Add your generated circuit diagram image here:
 
 # 👨‍💻 Author
 
-Dipanjan Khatua
+Aditi Chandra
